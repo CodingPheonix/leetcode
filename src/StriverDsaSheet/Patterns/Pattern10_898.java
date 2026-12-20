@@ -1,4 +1,4 @@
-package StriverDsaSheet;
+package StriverDsaSheet.Patterns;
 
 public class Pattern10_898 {
     public static void pattern10(int n) {
