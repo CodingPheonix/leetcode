@@ -1,7 +1,6 @@
 package StriverDsaSheet.BasicHashing;
 
 import java.util.HashMap;
-import java.util.Objects;
 
 public class SecondHighestOccurringElement_742 {
     public static int secondMostFrequentElement(int[] nums) {
