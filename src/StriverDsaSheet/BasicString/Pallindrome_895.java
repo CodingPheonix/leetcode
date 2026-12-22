@@ -11,6 +11,7 @@ public class Pallindrome_895 {
         return true;
     }
 
+    // just in case it is needed in other solutions
     public static String reverseString(String str){
         String reverse = "";
         for (int i = str.length() - 1; i >= 0; i--){
